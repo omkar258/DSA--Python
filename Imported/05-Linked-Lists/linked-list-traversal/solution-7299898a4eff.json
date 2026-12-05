@@ -1,0 +1,12 @@
+{
+  "title": "Linked List Traversal",
+  "source": "chatgpt-assistant",
+  "topic": "05-Linked-Lists",
+  "url": "",
+  "leetcode": "",
+  "time": "O(n)",
+  "space": "O(1)",
+  "note": "Requires compatible node objects",
+  "syntax_checked": true,
+  "correctness_verified": false
+}

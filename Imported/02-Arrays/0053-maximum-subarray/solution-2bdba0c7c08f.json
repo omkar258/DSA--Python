@@ -1,0 +1,12 @@
+{
+  "title": "Maximum Subarray",
+  "source": "chatgpt-assistant",
+  "topic": "02-Arrays",
+  "url": "https://leetcode.com/problems/maximum-subarray/",
+  "leetcode": "53",
+  "time": "O(n)",
+  "space": "O(n)",
+  "note": "Kadane; slicing creates a copy; nonempty input",
+  "syntax_checked": true,
+  "correctness_verified": false
+}

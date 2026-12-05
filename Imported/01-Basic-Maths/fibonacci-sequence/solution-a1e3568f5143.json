@@ -1,0 +1,12 @@
+{
+  "title": "Fibonacci Sequence",
+  "source": "chatgpt-assistant",
+  "topic": "01-Basic-Maths",
+  "url": "",
+  "leetcode": "",
+  "time": "O(n)",
+  "space": "O(n)",
+  "note": "Returns two terms even when n is 0 or 1",
+  "syntax_checked": true,
+  "correctness_verified": false
+}

@@ -1,0 +1,12 @@
+{
+  "title": "Number Square Tuples",
+  "source": "chatgpt-assistant",
+  "topic": "09-Python-Fundamentals",
+  "url": "",
+  "leetcode": "",
+  "time": "O(n)",
+  "space": "O(n)",
+  "note": "Alternative presentation",
+  "syntax_checked": true,
+  "correctness_verified": false
+}

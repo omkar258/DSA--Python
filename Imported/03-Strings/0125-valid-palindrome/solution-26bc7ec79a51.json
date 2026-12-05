@@ -1,0 +1,12 @@
+{
+  "title": "Valid Palindrome",
+  "source": "chatgpt-assistant",
+  "topic": "03-Strings",
+  "url": "https://leetcode.com/problems/valid-palindrome/",
+  "leetcode": "125",
+  "time": "O(n)",
+  "space": "O(n)",
+  "note": "Normalized string; not integer palindrome",
+  "syntax_checked": true,
+  "correctness_verified": false
+}

@@ -1,0 +1,12 @@
+{
+  "title": "Subarray Sum Equals K",
+  "source": "chatgpt-assistant",
+  "topic": "08-Prefix-Sum-and-Hashing",
+  "url": "https://leetcode.com/problems/subarray-sum-equals-k/",
+  "leetcode": "560",
+  "time": "O(n)",
+  "space": "O(n)",
+  "note": "Counts subarrays using prefix frequencies",
+  "syntax_checked": true,
+  "correctness_verified": false
+}

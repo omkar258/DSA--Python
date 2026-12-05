@@ -1,0 +1,12 @@
+{
+  "title": "Linked List Cycle",
+  "source": "chatgpt-assistant",
+  "topic": "05-Linked-Lists",
+  "url": "https://leetcode.com/problems/linked-list-cycle/",
+  "leetcode": "141",
+  "time": "O(n)",
+  "space": "O(1)",
+  "note": "Floyd cycle detection",
+  "syntax_checked": true,
+  "correctness_verified": false
+}

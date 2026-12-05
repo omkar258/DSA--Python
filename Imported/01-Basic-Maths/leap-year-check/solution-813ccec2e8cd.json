@@ -1,0 +1,12 @@
+{
+  "title": "Leap Year Check",
+  "source": "chatgpt-assistant",
+  "topic": "01-Basic-Maths",
+  "url": "",
+  "leetcode": "",
+  "time": "O(1)",
+  "space": "O(1)",
+  "note": "Gregorian rule",
+  "syntax_checked": true,
+  "correctness_verified": false
+}

@@ -1,0 +1,12 @@
+{
+  "title": "Middle of Linked List",
+  "source": "chatgpt-assistant",
+  "topic": "05-Linked-Lists",
+  "url": "https://leetcode.com/problems/middle-of-the-linked-list/",
+  "leetcode": "876",
+  "time": "O(n)",
+  "space": "O(1)",
+  "note": "Slow and fast pointers",
+  "syntax_checked": true,
+  "correctness_verified": false
+}

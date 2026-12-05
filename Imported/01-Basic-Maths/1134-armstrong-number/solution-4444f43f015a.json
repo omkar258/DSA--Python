@@ -1,0 +1,12 @@
+{
+  "title": "Armstrong Number",
+  "source": "chatgpt-assistant",
+  "topic": "01-Basic-Maths",
+  "url": "https://leetcode.com/problems/armstrong-number/",
+  "leetcode": "1134",
+  "time": "O(d)*",
+  "space": "O(d)",
+  "note": "Nonnegative input; d digits; exponentiation treated as unit-cost",
+  "syntax_checked": true,
+  "correctness_verified": false
+}

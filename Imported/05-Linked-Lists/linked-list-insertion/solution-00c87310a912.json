@@ -1,0 +1,12 @@
+{
+  "title": "Linked List Insertion",
+  "source": "chatgpt-assistant",
+  "topic": "05-Linked-Lists",
+  "url": "",
+  "leetcode": "",
+  "time": "O(1)",
+  "space": "O(1)",
+  "note": "Requires Node definition in calling environment",
+  "syntax_checked": true,
+  "correctness_verified": false
+}

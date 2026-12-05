@@ -1,0 +1,12 @@
+{
+  "title": "Two Sum",
+  "source": "chatgpt-assistant",
+  "topic": "02-Arrays",
+  "url": "https://leetcode.com/problems/two-sum/",
+  "leetcode": "1",
+  "time": "O(n)",
+  "space": "O(n)",
+  "note": "Hash map",
+  "syntax_checked": true,
+  "correctness_verified": false
+}

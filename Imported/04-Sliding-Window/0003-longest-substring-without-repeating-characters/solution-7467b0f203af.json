@@ -1,0 +1,12 @@
+{
+  "title": "Longest Substring Without Repeating Characters",
+  "source": "chatgpt-assistant",
+  "topic": "04-Sliding-Window",
+  "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters/",
+  "leetcode": "3",
+  "time": "O(n)",
+  "space": "O(u)",
+  "note": "u distinct characters",
+  "syntax_checked": true,
+  "correctness_verified": false
+}

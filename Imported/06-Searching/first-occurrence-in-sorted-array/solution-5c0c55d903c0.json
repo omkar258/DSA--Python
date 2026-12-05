@@ -1,0 +1,12 @@
+{
+  "title": "First Occurrence in Sorted Array",
+  "source": "chatgpt-assistant",
+  "topic": "06-Searching",
+  "url": "",
+  "leetcode": "",
+  "time": "O(log n)",
+  "space": "O(1)",
+  "note": "Binary search; not full LeetCode 34",
+  "syntax_checked": true,
+  "correctness_verified": false
+}

@@ -1,0 +1,12 @@
+{
+  "title": "Valid Parentheses",
+  "source": "chatgpt-assistant",
+  "topic": "07-Stacks",
+  "url": "https://leetcode.com/problems/valid-parentheses/",
+  "leetcode": "20",
+  "time": "O(n)",
+  "space": "O(n)",
+  "note": "Assumes bracket-only input",
+  "syntax_checked": true,
+  "correctness_verified": false
+}

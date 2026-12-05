@@ -1,0 +1,12 @@
+{
+  "title": "Move Zeroes",
+  "source": "chatgpt-assistant",
+  "topic": "02-Arrays",
+  "url": "https://leetcode.com/problems/move-zeroes/",
+  "leetcode": "283",
+  "time": "O(n)",
+  "space": "O(1)",
+  "note": "Mutates list; returns it rather than None",
+  "syntax_checked": true,
+  "correctness_verified": false
+}

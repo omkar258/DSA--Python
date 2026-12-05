@@ -1,0 +1,12 @@
+{
+  "title": "First Nonrepeating Character",
+  "source": "chatgpt-assistant",
+  "topic": "03-Strings",
+  "url": "",
+  "leetcode": "",
+  "time": "O(n)",
+  "space": "O(u)",
+  "note": "Returns character, not index; u distinct characters",
+  "syntax_checked": true,
+  "correctness_verified": false
+}

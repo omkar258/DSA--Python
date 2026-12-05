@@ -1,0 +1,12 @@
+{
+  "title": "List Intersection with Duplicates",
+  "source": "chatgpt-assistant",
+  "topic": "02-Arrays",
+  "url": "",
+  "leetcode": "",
+  "time": "O(n*m)",
+  "space": "O(n)",
+  "note": "Preserves duplicates from first list; not exact LeetCode 349 or 350",
+  "syntax_checked": true,
+  "correctness_verified": false
+}

@@ -1,0 +1,12 @@
+{
+  "title": "Median of One Array",
+  "source": "chatgpt-assistant",
+  "topic": "10-Sorting",
+  "url": "",
+  "leetcode": "",
+  "time": "O(n^2)",
+  "space": "O(1)",
+  "note": "Bubble sort mutates input; nonempty array assumed",
+  "syntax_checked": true,
+  "correctness_verified": false
+}

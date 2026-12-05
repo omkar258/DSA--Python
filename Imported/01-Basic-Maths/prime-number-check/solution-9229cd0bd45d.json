@@ -1,0 +1,12 @@
+{
+  "title": "Prime Number Check",
+  "source": "chatgpt-assistant",
+  "topic": "01-Basic-Maths",
+  "url": "",
+  "leetcode": "",
+  "time": "O(sqrt(n))",
+  "space": "O(1)",
+  "note": "Alternative presentation of same algorithm",
+  "syntax_checked": true,
+  "correctness_verified": false
+}

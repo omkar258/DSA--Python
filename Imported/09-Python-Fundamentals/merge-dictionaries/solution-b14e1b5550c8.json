@@ -1,0 +1,12 @@
+{
+  "title": "Merge Dictionaries",
+  "source": "chatgpt-assistant",
+  "topic": "09-Python-Fundamentals",
+  "url": "",
+  "leetcode": "",
+  "time": "O(n)",
+  "space": "O(n)",
+  "note": "n total input entries; later keys override earlier ones",
+  "syntax_checked": true,
+  "correctness_verified": false
+}

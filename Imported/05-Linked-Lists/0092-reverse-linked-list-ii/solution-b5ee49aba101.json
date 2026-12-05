@@ -1,0 +1,12 @@
+{
+  "title": "Reverse Linked List II",
+  "source": "chatgpt-assistant",
+  "topic": "05-Linked-Lists",
+  "url": "https://leetcode.com/problems/reverse-linked-list-ii/",
+  "leetcode": "92",
+  "time": "O(n)",
+  "space": "O(1)",
+  "note": "Requires ListNode definition; valid positions assumed",
+  "syntax_checked": true,
+  "correctness_verified": false
+}

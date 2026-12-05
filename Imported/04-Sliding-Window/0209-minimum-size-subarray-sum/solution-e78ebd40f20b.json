@@ -1,0 +1,12 @@
+{
+  "title": "Minimum Size Subarray Sum",
+  "source": "chatgpt-assistant",
+  "topic": "04-Sliding-Window",
+  "url": "https://leetcode.com/problems/minimum-size-subarray-sum/",
+  "leetcode": "209",
+  "time": "O(n)",
+  "space": "O(1)",
+  "note": "Positive inputs and target assumed",
+  "syntax_checked": true,
+  "correctness_verified": false
+}

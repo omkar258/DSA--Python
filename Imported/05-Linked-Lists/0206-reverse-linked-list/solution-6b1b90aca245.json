@@ -1,0 +1,12 @@
+{
+  "title": "Reverse Linked List",
+  "source": "chatgpt-assistant",
+  "topic": "05-Linked-Lists",
+  "url": "https://leetcode.com/problems/reverse-linked-list/",
+  "leetcode": "206",
+  "time": "O(n)",
+  "space": "O(1)",
+  "note": "Iterative pointer reversal",
+  "syntax_checked": true,
+  "correctness_verified": false
+}

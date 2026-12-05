@@ -1,0 +1,12 @@
+{
+  "title": "Maximum Fixed Window Sum",
+  "source": "chatgpt-assistant",
+  "topic": "04-Sliding-Window",
+  "url": "",
+  "leetcode": "",
+  "time": "O(n)",
+  "space": "O(k)",
+  "note": "Initial slice; assumes 1 <= k <= n",
+  "syntax_checked": true,
+  "correctness_verified": false
+}

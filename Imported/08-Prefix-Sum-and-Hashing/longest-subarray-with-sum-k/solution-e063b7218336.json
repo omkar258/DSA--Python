@@ -1,0 +1,12 @@
+{
+  "title": "Longest Subarray with Sum K",
+  "source": "chatgpt-assistant",
+  "topic": "08-Prefix-Sum-and-Hashing",
+  "url": "",
+  "leetcode": "",
+  "time": "O(n)",
+  "space": "O(n)",
+  "note": "First prefix index",
+  "syntax_checked": true,
+  "correctness_verified": false
+}
